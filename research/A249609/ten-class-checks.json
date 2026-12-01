@@ -1,0 +1,26 @@
+{
+ "reduction-205454": {
+  "source": "reductions/OeisA249609.conjecture.R1.H2.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2.R1.H1.R1.lean",
+  "sha256": "24ec9eccac92aadb5c6fd751675b42c515c3643ddad964cf37970cb7302f1fc8",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+ },
+ "H1-211308": {
+  "source": "proofs/OeisA249609.conjecture.R1.H2.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.lean",
+  "sha256": "ad0055f96891a2a8aafbcea3128b7048b840b0ee3d0087929874db5b117266eb",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+ },
+ "H3-212913": {
+  "source": "proofs/OeisA249609.conjecture.R1.H2.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.lean",
+  "sha256": "ce42387bc828e437e3c05c432a0336635d033d7a15c1a3a7c7e804c63acfbca6",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+ },
+ "H4-213649": {
+  "source": "proofs/OeisA249609.conjecture.R1.H2.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.lean",
+  "sha256": "47bc7b71eca8d6cd10002fa458143d2fb9266282c4ddcbb028d078e119201806",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+ }
+}
